@@ -1,0 +1,58 @@
+{
+  "valid": true,
+  "isolated_extraction": true,
+  "checked_scenes": [
+    "Seattle_Escape_Mixed.usda",
+    "Seattle_ThirdPerson_Collapse.usda",
+    "Seattle_FirstPerson_Earthquake.usda",
+    "Seattle_Wasteland_Cataclysm.usda",
+    "Seattle_Cataclysm_LivePhysics.usdc"
+  ],
+  "checked_layer_count": 8,
+  "checked_layers": [
+    "Assets/Runner/Runner_Character.usdc",
+    "Seattle_Cataclysm_Base.usdc",
+    "Seattle_Cataclysm_LivePhysics.usdc",
+    "Seattle_Escape_Mixed.usda",
+    "Seattle_FirstPerson_Earthquake.usda",
+    "Seattle_ThirdPerson_Collapse.usda",
+    "Seattle_Wasteland_Base.usdc",
+    "Seattle_Wasteland_Cataclysm.usda"
+  ],
+  "checked_asset_count": 5,
+  "checked_assets": [
+    "Assets/Runner/weathered_fabric.png",
+    "Assets/rusted_metal.png",
+    "Assets/smoke.nvdb",
+    "Assets/wasteland_sky.png",
+    "Assets/weathered_concrete.png"
+  ],
+  "software_mdl_shaders": [
+    "OmniVolumeDensity.mdl"
+  ],
+  "missing_dependencies": [],
+  "master_camera": "/SeattleRuins/ThirdPerson/Cameras/MixedCut",
+  "master_fps": 24,
+  "master_frames": [
+    0,
+    384
+  ],
+  "runner_root": "/SeattleRuins/EscapeRunner",
+  "relative_layer_offsets_valid": true,
+  "localized_package_references": [
+    {
+      "layer": "Seattle_ThirdPerson_Collapse.usda",
+      "changes": [
+        {
+          "from": "C:/Users/renji/Documents/Codex/2026-11-09/w-x/outputs/Seattle_Wasteland/Assets/Runner/weathered_fabric.png",
+          "to": "Assets/Runner/weathered_fabric.png"
+        },
+        {
+          "from": "C:/Users/renji/Documents/Codex/2026-11-09/w-x/outputs/Seattle_Wasteland/Assets/Runner/Runner_Character.usdc",
+          "to": "Assets/Runner/Runner_Character.usdc"
+        }
+      ]
+    }
+  ],
+  "live_source_scenes_modified": false
+}

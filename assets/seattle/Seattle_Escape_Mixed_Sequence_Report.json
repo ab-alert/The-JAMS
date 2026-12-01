@@ -1,0 +1,97 @@
+{
+  "file": "C:\\Users\\renji\\Documents\\Codex\\2026-11-09\\w-x\\outputs\\Seattle_Wasteland\\Seattle_Escape_Mixed.usda",
+  "preferred_camera": "/SeattleRuins/ThirdPerson/Cameras/MixedCut",
+  "fps": 24,
+  "duration_seconds": 16,
+  "start_frame": 0,
+  "end_frame": 384,
+  "source_layer": "Seattle_ThirdPerson_Collapse.usda",
+  "source_layer_offset_frames": 48,
+  "nested_first_person_offset_frames": -48,
+  "world_time_matches_first_person": true,
+  "third_person_camera_evaluated_in_master_clock": true,
+  "runner_root": "/SeattleRuins/EscapeRunner",
+  "runner_visibility_cuts": [
+    {
+      "frame": 0,
+      "visibility": "invisible"
+    },
+    {
+      "frame": 48,
+      "visibility": "inherited"
+    },
+    {
+      "frame": 192,
+      "visibility": "invisible"
+    },
+    {
+      "frame": 240,
+      "visibility": "inherited"
+    },
+    {
+      "frame": 336,
+      "visibility": "invisible"
+    }
+  ],
+  "camera_sample_count": 390,
+  "cut_guard_frames": [
+    47.999,
+    191.999,
+    239.999,
+    335.999
+  ],
+  "cuts": [
+    {
+      "start_frame": 0,
+      "end_frame_exclusive": 48,
+      "view": "first_person",
+      "camera": "/SeattleRuins/Escape/Cameras/FirstPersonRun",
+      "start_seconds": 0.0,
+      "end_seconds": 2.0
+    },
+    {
+      "start_frame": 48,
+      "end_frame_exclusive": 192,
+      "view": "third_person",
+      "camera": "/SeattleRuins/ThirdPerson/Cameras/ChaseCollapse",
+      "start_seconds": 2.0,
+      "end_seconds": 8.0
+    },
+    {
+      "start_frame": 192,
+      "end_frame_exclusive": 240,
+      "view": "first_person",
+      "camera": "/SeattleRuins/Escape/Cameras/FirstPersonRun",
+      "start_seconds": 8.0,
+      "end_seconds": 10.0
+    },
+    {
+      "start_frame": 240,
+      "end_frame_exclusive": 336,
+      "view": "third_person",
+      "camera": "/SeattleRuins/ThirdPerson/Cameras/ChaseCollapse",
+      "start_seconds": 10.0,
+      "end_seconds": 14.0
+    },
+    {
+      "start_frame": 336,
+      "end_frame_exclusive": 384,
+      "view": "first_person",
+      "camera": "/SeattleRuins/Escape/Cameras/FirstPersonRun",
+      "start_seconds": 14.0,
+      "end_seconds": 16.0
+    }
+  ],
+  "source_fractional_camera_samples": {
+    "/SeattleRuins/Escape/Cameras/FirstPersonRun": [],
+    "/SeattleRuins/ThirdPerson/Cameras/ChaseCollapse": [
+      167.999
+    ]
+  },
+  "source_fractional_samples_already_in_master_clock": true,
+  "source_scenes_modified": false,
+  "source_sha256": {
+    "C:\\Users\\renji\\Documents\\Codex\\2026-11-09\\w-x\\outputs\\Seattle_Wasteland\\Seattle_ThirdPerson_Collapse.usda": "8070218a4061ef36d882fe7979272488ed0ebb3b92a117d7f5a9746cf6360b23",
+    "C:\\Users\\renji\\Documents\\Codex\\2026-11-09\\w-x\\outputs\\Seattle_Wasteland\\Seattle_FirstPerson_Earthquake.usda": "6801ff8f044a019c9eafdcbef1ae31ffd0f79ec13d9dcc1e614fca28cda90d51"
+  }
+}

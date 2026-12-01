@@ -1,0 +1,5 @@
+#usda 1.0
+(
+    documentation = "Jiayue's First World authoring layer. Set this as the authoring layer before editing. Original Seattle prim paths are preserved for skeleton, camera and animation bindings."
+    subLayers = [@../assets/seattle/Seattle_Escape_Mixed.usda@]
+)

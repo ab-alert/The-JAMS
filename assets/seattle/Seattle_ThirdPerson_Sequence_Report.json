@@ -1,0 +1,330 @@
+{
+  "runner": {
+    "root_path": "/SeattleRuins/EscapeRunner",
+    "asset": "C:/Users/renji/Documents/Codex/2026-11-09/w-x/outputs/Seattle_Wasteland/Assets/Runner/Runner_Character.usdc",
+    "animation": "Authored 2-bone IK run on a detailed real skinned human; no new physics simulation",
+    "character_height_m": 1.78,
+    "source_units": "centimeters",
+    "normalize_scale": 0.00997913870584182,
+    "frames": 289,
+    "fps": 24,
+    "duration_seconds": 12,
+    "cycle_seconds": 0.6,
+    "joint_count": 101,
+    "skinned_mesh_count": 12,
+    "source_vertices": 28298,
+    "backpack": "/SeattleRuins/EscapeRunner/Normalize/Human/Backpack",
+    "foot_ankle_height_cm": {
+      "L": [
+        9.869,
+        59.864
+      ],
+      "R": [
+        9.869,
+        59.864
+      ]
+    },
+    "hand_foreaft_cm": {
+      "L": [
+        -36.937,
+        -5.968
+      ],
+      "R": [
+        -36.937,
+        -5.968
+      ]
+    },
+    "max_ankle_ik_error_cm": 1.41517,
+    "materials": "orange weathered field jacket, dark cargo pants, shoes, cap, warm skin, olive cloth backpack"
+  },
+  "camera": {
+    "camera_path": "/SeattleRuins/ThirdPerson/Cameras/ChaseCollapse",
+    "fps": 24.0,
+    "seconds": 12.0,
+    "sample_count": 290,
+    "timeline_range": [
+      0,
+      288
+    ],
+    "capture_range": [
+      0,
+      287
+    ],
+    "cut_frame": 120,
+    "cut_seconds": 5.0,
+    "source_offset_frames": -48,
+    "source_scale": 1.0,
+    "physics_source_range": [
+      0,
+      288
+    ],
+    "primary_falling_tower": "/SeattleRuins/Cataclysm/Physics/Dynamic/Tower_05/Building",
+    "runner_height_m": 1.78,
+    "runner_route": "escape_camera.route_at(t+2,seconds=16); feet Z23; Y490..430",
+    "route_start": [
+      120.0,
+      490.0,
+      24.82
+    ],
+    "route_end": [
+      120.0,
+      430.0,
+      24.82
+    ],
+    "camera_parent_transform_reset": true,
+    "focal_range_mm": [
+      20.0,
+      34.960931173064466
+    ],
+    "opening_runner_pixels_1080p": [
+      218.88299231792007,
+      220.52877343088377
+    ],
+    "opening_runner_pixels_720p": [
+      145.9219948786134,
+      147.01918228725586
+    ],
+    "full_tower_fit_starts_seconds": 5.0,
+    "max_tower_abs_ndc": 0.9081603507743442,
+    "late_rig_base_yz": [
+      590.0,
+      92.0
+    ],
+    "late_rig_minimum_focal_capacity": 21.32233624455087,
+    "framing_samples": [
+      {
+        "time": 0.0,
+        "shot": "runner chase",
+        "eye": [
+          118.5,
+          497.8,
+          25.45
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 219.1156130852485,
+        "runner_height_720p": 146.07707539016567,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 5.7385941783908345,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 43.6375331264079
+      },
+      {
+        "time": 1.0,
+        "shot": "runner chase",
+        "eye": [
+          118.50788383918463,
+          492.8,
+          25.439419865458735
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 219.2589743971641,
+        "runner_height_720p": 146.17264959810942,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 7.774126021189318,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 41.69579521763306
+      },
+      {
+        "time": 2.0,
+        "shot": "runner chase",
+        "eye": [
+          118.51188728826834,
+          487.8,
+          25.467119017293314
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 218.99654021668118,
+        "runner_height_720p": 145.99769347778746,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 9.763538065410339,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 39.790444441576895
+      },
+      {
+        "time": 3.0,
+        "shot": "runner chase",
+        "eye": [
+          118.51003986766243,
+          482.8,
+          25.432880982706685
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 219.33466172319928,
+        "runner_height_720p": 146.2231078154662,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 10.3851370643488,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 37.933424772526664
+      },
+      {
+        "time": 4.0,
+        "shot": "runner chase",
+        "eye": [
+          117.73905307541644,
+          477.8,
+          25.460580134541264
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 220.3761128258309,
+        "runner_height_720p": 146.91740855055392,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 10.22158047116136,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 36.897420686722555
+      },
+      {
+        "time": 4.958333333333333,
+        "shot": "runner chase",
+        "eye": [
+          118.2743513665195,
+          473.0083333333333,
+          25.438672232961103
+        ],
+        "focal_mm": 20.5,
+        "runner_height_1080p": 219.1496437061053,
+        "runner_height_720p": 146.09976247073686,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 7.540815583252955,
+        "full_tower_required": false,
+        "camera_west_lip_clearance": 34.68716800668115
+      },
+      {
+        "time": 5.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.9945152198339,
+          590.0,
+          92.0
+        ],
+        "focal_mm": 20.0,
+        "runner_height_1080p": 11.98298203864752,
+        "runner_height_720p": 7.98865469243168,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 0.8535650029743428,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 6.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.9425359982263,
+          589.667638483965,
+          92.44314868804665
+        ],
+        "focal_mm": 20.532177528749596,
+        "runner_height_1080p": 11.800001788347911,
+        "runner_height_720p": 7.866667858898608,
+        "runner_fully_in_frame": true,
+        "tower_max_abs_ndc": 0.8000204395241102,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 7.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.80626232506393,
+          588.8104956268221,
+          93.58600583090379
+        ],
+        "focal_mm": 22.444987295513442,
+        "runner_height_1080p": 12.823022374115343,
+        "runner_height_720p": 8.548681582743562,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.9020644875116727,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 8.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.61473654182387,
+          587.6384839650145,
+          95.14868804664724
+        ],
+        "focal_mm": 23.617860291022446,
+        "runner_height_1080p": 13.827136532824301,
+        "runner_height_720p": 9.218091021882868,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.8859963569791338,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 9.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.3992168164963,
+          586.3615160349855,
+          96.85131195335276
+        ],
+        "focal_mm": 27.594959051735334,
+        "runner_height_1080p": 16.93090905701976,
+        "runner_height_720p": 11.287272704679841,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.8768963026760845,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 10.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.19512020316736,
+          585.1895043731779,
+          98.41399416909621
+        ],
+        "focal_mm": 31.463299977729186,
+        "runner_height_1080p": 20.493892530517215,
+        "runner_height_720p": 13.66259502034481,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.8817498436153225,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 11.0,
+        "shot": "collapse observation",
+        "eye": [
+          189.04203952251854,
+          584.332361516035,
+          99.55685131195335
+        ],
+        "focal_mm": 33.81342752874959,
+        "runner_height_1080p": 23.412827485353617,
+        "runner_height_720p": 15.608551656902412,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.8245268236965742,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      },
+      {
+        "time": 12.0,
+        "shot": "collapse observation",
+        "eye": [
+          188.98181394866916,
+          584.0,
+          100.0
+        ],
+        "focal_mm": 34.960931173064466,
+        "runner_height_1080p": 25.670510656215697,
+        "runner_height_720p": 17.113673770810465,
+        "runner_fully_in_frame": false,
+        "tower_max_abs_ndc": 0.7167739929885178,
+        "full_tower_required": true,
+        "camera_west_lip_clearance": 1.25
+      }
+    ],
+    "finale": "complete falling tower; runner may be off-screen"
+  },
+  "seconds": 12,
+  "fps": 24,
+  "first_person_layer_offset_frames": -48,
+  "first_person_source_seconds": [
+    2,
+    14
+  ],
+  "tower_motion": "Existing baked PhysX trajectory, unchanged"
+}

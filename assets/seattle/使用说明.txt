@@ -1,0 +1,38 @@
+﻿废墟西雅图 · 城市崩塌电影工程
+
+源工程打开方式
+1. 完整解压 Seattle_Cinematic_Source.zip，保持USD、USDC与Assets的相对位置。
+2. 在 NVIDIA Omniverse USD Composer 中选择 File > Open，打开 Seattle_Escape_Mixed.usda。
+3. 使用相机 /SeattleRuins/ThirdPerson/Cameras/MixedCut，将时间轴拖回0并播放。
+   Master时间轴0–384帧、24fps，共16秒；渲染帧范围为0–383。
+   本机也可在资源管理器中双击 Open_Seattle_Cinematic.cmd 启动。
+
+镜头与版本
+Master混合镜头：0–2秒第一人称，2–8秒第三人称，8–10秒第一人称，
+10–14秒第三人称，14–16秒第一人称；第三人称内部保留人物到高楼的硬切。
+第一人称单独场景：Seattle_FirstPerson_Earthquake.usda，0–384帧、24fps。
+相机 /SeattleRuins/Escape/Cameras/FirstPersonRun。
+第三人称单独场景：Seattle_ThirdPerson_Collapse.usda，0–288帧、24fps。
+相机 /SeattleRuins/ThirdPerson/Cameras/ChaseCollapse。
+第三人称场景时间0对应Master时间2秒，因此切换视点时物理时间连续。
+
+人物与坍塌动画
+人物采用带蒙皮和骨骼的人类模型，奔跑为编写的两骨IK骨骼动画，附背包与材质。
+原有8栋楼体、100个碎块使用PhysX计算后将位置与旋转烘焙到USD时间轴。
+近景地面开裂、碎板坠落、地震位移和运镜是可编辑的确定性动画。
+人物IK、近景关键帧与楼体PhysX烘焙为不同动画来源；切换镜头不会重新求解楼体。
+Seattle_Cataclysm_LivePhysics.usdc保存可修改的物理模拟初始状态。
+
+源文件与素材
+包内含4个主层、2份Base依赖、LivePhysics版本、人物骨骼资产、纹理/天空/
+体积烟雾、Python源码、启动器、动画/物理报告、最新镜头预览与16秒脚步地震音效。
+人物来源说明和许可证保留在Assets/Runner目录。
+_package/Source_Manifest.json记录每个源文件的大小和SHA-256。
+_package/USD_Dependency_Validation.json记录从独立解压目录进行的依赖核对。
+Composer内置MDL着色器由安装的软件提供。
+
+渲染视频
+本次交付目录另外提供：Seattle_Escape_Mixed_16s.mp4、Seattle_ThirdPerson_Collapse_12s.mp4。
+若交付目录存在最终MP4，可直接复制到剪辑软件或移动硬盘。
+源ZIP不收录MP4和逐帧渲染缓存，以保持工程包体积紧凑。
+SHA256.json记录本交付目录这次生成/复制的文件校验值。
