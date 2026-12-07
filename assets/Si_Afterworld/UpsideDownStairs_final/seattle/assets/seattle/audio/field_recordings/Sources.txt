@@ -1,0 +1,24 @@
+Seattle Center earthquake sound mix
+
+All five recordings below are licensed under CC0. The local files are
+the public high-quality preview files linked by their Freesound pages.
+The mix uses edited excerpts with EQ, timing changes, stereo placement
+and level adjustments. The resulting earthquake soundtrack is fiction.
+
+debris.mp3 — Big falling debris (crash), xkeril
+https://freesound.org/people/xkeril/sounds/703247/
+
+concrete.mp3 — Concrete SMASH 2, magnuswaker
+https://freesound.org/people/magnuswaker/sounds/522099/
+
+steel.mp3 — Metallic Groan, hinchinbrook
+https://freesound.org/people/hinchinbrook/sounds/496836/
+
+boots.mp3 — Footsteps, artemditkovsky
+https://freesound.org/people/artemditkovsky/sounds/856942/
+
+thunder.mp3 — 230405 Thunder DRY rolling distant low rumbles, TRP
+https://freesound.org/people/TRP/sounds/717845/
+
+The rumble envelope is controlled by the project's Nisqually acceleration
+data. https://escweb.wr.usgs.gov/nsmp-data/data_sets/20010228_1.html

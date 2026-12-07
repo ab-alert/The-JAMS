@@ -1,0 +1,21 @@
+﻿废墟西雅图 · 街区坍塌
+
+先把整个 ZIP 解压到一个文件夹，再从解压目录打开文件。
+
+打开项目
+双击 Open_Seattle_Cesium_District.cmd 可启动本机的 USD Composer。
+也可以在 Composer 里通过 File → Open 打开 Seattle_Cesium_District_Collapse.usda。
+Cesium 地图需要启用 Cesium for Omniverse，并使用本机 Cesium ion 授权访问地图资产。
+
+观看视频
+assets/seattle/renders/Seattle_The_Escape_District_Collapse_1080p.mp4
+1920 × 1080，24 fps，17 秒，MP4（H.264 + AAC）。
+约 5.75 秒，街边砖楼开始倾倒。8.5 秒切到屋顶全景。
+结尾约两秒使用同一机位已有的 Cesium 底图，并合成新版尘雾和音轨。
+
+编辑场景
+舞台树 /SeattleQuake/DistrictCollapse/Buildings 包含 8 栋新增的可编辑建筑。
+各建筑含独立楼段和坠落动画。脚本和全部 USD 依赖随项目收录。
+数据文件在 data/，实际使用的地震记录为 2001 年 Nisqually 地震的 USGS 西雅图 7027 测站数据。
+完整新版音轨在 assets/seattle/audio/，拟音素材授权见 field_recordings/Sources.txt。
+原有镜头、其他版本和历史备份随包附上。Cesium 地图由联网扩展加载。

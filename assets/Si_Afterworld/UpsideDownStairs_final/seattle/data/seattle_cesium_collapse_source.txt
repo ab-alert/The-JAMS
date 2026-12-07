@@ -1,0 +1,24 @@
+THE ESCAPE — Seattle Center collapse in two views
+
+Open Open_Seattle_Cesium_Collapse.cmd from File Explorer to open the scene in
+USD Composer with Cesium ion. The source USD is Seattle_Cesium_Collapse.usda.
+The geometry and animation are in the relative USD sublayer of the same name.
+
+Play from frame 0. The launcher switches from WalkerEyes at street level to
+CollapseOverview at frame 228. Both cameras also appear in the viewport
+camera menu for inspection. The combined export starts at scene frame 24
+and makes the same cut at 8.5 screen seconds. It follows one shared sequence
+of collapse events.
+
+The city is streamed from Google Photorealistic 3D Tiles through Cesium ion.
+The fissure crosses the Seattle Center approach, with a roughly 420-meter
+footprint, a maximum width of about 58 meters and cliffs descending to a
+modeled floor. The four collapsing buildings and their damage are fictional.
+They are editable meshes with animated transforms. The debris and road rafts
+use gravity-calibrated keyframes. A Cesium clipping mask opens the area beneath
+the independently animated replacement street geometry.
+
+The Nisqually 2001 accelerogram from USGS Seattle station 7027 drives camera
+shake, the vibration of the slabs and the soundtrack's seismic rumble. Tower
+release times, the camera cut and lighting progression are authored for the film.
+See seattle_cesium_quake_source.txt for the raw data source and conversion.
