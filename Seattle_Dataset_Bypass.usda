@@ -1,0 +1,29 @@
+#usda 1.0
+(
+    customLayerData = {
+        string dataset = "USGS station 7027, 2001 Nisqually"
+        string datasetMapping = "data/usgs_dataset_mapping.json"
+        string preferredCamera = "/SeattleQuake/Cameras/DatasetRooftop"
+        string sceneType = "Artistic data-driven environmental response"
+        int shotEndFrame = 431
+        int shotStartFrame = 96
+        string variantPrim = "/SeattleQuake"
+        string variantSet = "datasetResponse"
+    }
+    endTimeCode = 431
+    framesPerSecond = 24
+    startTimeCode = 0
+    subLayers = [
+        @Seattle_Dataset_Behaviors.usda@
+    ]
+    timeCodesPerSecond = 24
+)
+
+over "SeattleQuake" (
+    variants = {
+        string datasetResponse = "bypass"
+    }
+)
+{
+}
+

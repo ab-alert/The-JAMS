@@ -1,0 +1,26 @@
+{
+  "valid": true,
+  "source_url": "https://ca.water.usgs.gov/nsmp/20010228_1/zips/20010228_1_corr.zip",
+  "original_archive_sha256": "a9f1bc0928e4ed8564c2cdbd2884d5234a6f3305aca46b561700a8dd7f84417c",
+  "station": 7027,
+  "recorder": 727,
+  "corrected_component_files": {
+    "0727c_a.smc": {
+      "sha256": "c5d88c0c75c1580daa3b0f07117dff9d267b847914db189b3ebd65d0611a0d28",
+      "sample_rate_hz": 200.0,
+      "samples": 15000
+    },
+    "0727a_a.smc": {
+      "sha256": "9cf0dd1c0a5d3271a48d34e9735399665335f3fa03f6a344a0518ff43cf5d5d6",
+      "sample_rate_hz": 200.0,
+      "samples": 15000
+    },
+    "0727b_a.smc": {
+      "sha256": "211e42968540306c34d4364778c9215804bdc6c5a0438423a2511efc0e5f9cdc",
+      "sample_rate_hz": 200.0,
+      "samples": 15000
+    }
+  },
+  "csv_rows_verified": 4001,
+  "maximum_rounding_error_cm_s2": 5.0000000000050004e-06
+}

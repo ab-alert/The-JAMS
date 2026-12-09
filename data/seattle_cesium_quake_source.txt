@@ -1,0 +1,31 @@
+THE ESCAPE — Seattle street-level earthquake sequence
+
+Open Open_Seattle_Cesium_FirstPerson.cmd in File Explorer to load the stage in
+USD Composer, then play the Timeline from frame 0. The USD is editable and
+uses the WalkerEyes camera. The launcher keeps the local Cesium authorization
+in the Composer session. On another computer select an authorized Cesium ion
+token for asset 2275207 in the Cesium panel.
+
+City: Google Photorealistic 3D Tiles provided by Cesium ion, asset 2275207.
+The setting is Broad Street near Seattle Center. The editable scene adds
+fracturing asphalt, a falling streetlight and flying debris to live map tiles.
+
+Motion: USGS National Strong Motion Network, 2001 Nisqually earthquake
+(February 28, 2001, Mw 6.8), Seattle Fire Station 28, station 7027, recorder
+0727. The extracted CSV preserves seconds and the three corrected acceleration
+components in cm/s² at 200 samples per second, from 15 to 35 seconds in the
+instrument record. Components come from 0727c_a.smc (east), 0727a_a.smc
+(north) and 0727b_a.smc (up).
+
+Archive: https://escweb.wr.usgs.gov/nsmp-data/data_sets/20010228_1.html
+Station and components: https://escweb.wr.usgs.gov/nsmp-data/recent_events/20010228_1_peaks.html
+Corrected files: https://ca.water.usgs.gov/nsmp/20010228_1/zips/20010228_1_corr.zip
+
+The fictional scene starts normally. At 5.75 screen seconds the accelerogram
+is replayed from 17.75 recorded seconds at 1.75× speed. A short averaging
+window smooths the three acceleration channels. The result offsets and tilts
+the eye-level camera. The rolling RMS of these channels drives the rumble and
+adds to a running shaking total, which triggers fracture when it crosses the
+scene threshold. The released debris follows a gravity-calibrated trajectory.
+The changing sky has its own authored lighting animation. The street is a
+fictional event rendered on a geographically accurate map backdrop.

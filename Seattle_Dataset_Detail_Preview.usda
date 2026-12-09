@@ -1,0 +1,41 @@
+#usda 1.0
+(
+    customLayerData = {
+        string preferredCamera = "/SeattleQuake/Cameras/DatasetDetail"
+        string purpose = "Offline close-up of the actual USGS-driven fixture responses; no streamed map backdrop required"
+        int shotEndFrame = 431
+        int shotStartFrame = 96
+    }
+    defaultPrim = "SeattleQuake"
+    endTimeCode = 431
+    framesPerSecond = 24
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @Seattle_Dataset_Behaviors.usda@
+    ]
+    timeCodesPerSecond = 24
+    upAxis = "Z"
+)
+
+over "Google_Photorealistic_3D_Tiles"
+{
+    token visibility = "invisible"
+}
+
+over "SeattleQuake"
+{
+    over "Cameras"
+    {
+        def Camera "DatasetDetail"
+        {
+            float2 clippingRange = (0.08, 1500)
+            float focalLength = 26.5
+            float horizontalAperture = 36
+            float verticalAperture = 20.25
+            matrix4d xformOp:transform = ( (0.9342372919542271, 0.35665204656924676, 0, 0), (-0.13598409000549824, 0.35620546473138065, 0.9244598391281676, -0), (0.32971049359613763, -0.8636648566275398, 0.38127943275125964, 0), (122.03042794277702, -361.1275032615158, 81.10000000000001, 0.9999999999999999) )
+            uniform token[] xformOpOrder = ["!resetXformStack!", "xformOp:transform"]
+        }
+    }
+}
+

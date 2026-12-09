@@ -1,0 +1,35 @@
+THE ESCAPE — Seattle before and after the collapse
+
+Source: NOAA National Centers for Environmental Information (NCEI)
+Dataset: Local Climatological Data (LCD), 2024, Seattle Tacoma Airport
+Station: 72793024233 / KSEA
+Archive: https://www.ncei.noaa.gov/data/local-climatological-data/access/2024/72793024233.csv
+Documentation: https://www.ncei.noaa.gov/pub/data/cdo/documentation/LCD_documentation.pdf
+
+seattle_weather.csv preserves five consecutive FM-15 reports, recorded from
+12:53 to 16:53 local standard time (PST) on January 3, 2024. Each observed
+hour is played two seconds apart, with smooth interpolation between reports.
+On-screen values show the latest record reached by the replay.
+
+HourlyPrecipitation (in × 25.4) gives total rainfall over the previous hour
+in millimeters. The shader and particle controls use it to increase the
+number of visible raindrops and darken and smooth the wet asphalt. Wetness
+accumulates during the rain and decays gradually when it clears.
+
+HourlyVisibility (mi × 1.609344) gives reported visibility in kilometers.
+Lower values reduce contrast on distant buildings and increase atmospheric
+haze in the RTX render. This is a visual mapping to the scale of the scene.
+
+HourlyWindSpeed (mph × 0.44704) and HourlyWindDirection (degrees from true
+north) steer the droplets. The city is a stylized Seattle scene and the
+collapse is a fictional narrative event.
+
+Open Seattle_Before_Weather.usda in Composer and select the WeatherComparison
+camera. The five observations start at USD frames 0, 48, 96, 144 and 192.
+Frame 96 is the lowest-visibility observation. The time-sampled controls are
+under /SeattleBefore/Weather. The baked USD includes the raindrops and wetness;
+the render script layers on the animated RTX atmospheric fog.
+
+The comparison edit pairs the 10-second weather scene with the 16-second
+collapse sequence from Seattle_Cinematic.usda. The final 1080p MP4 is in
+assets/seattle/renders/Seattle_Before_After_NOAA_1080p.mp4.

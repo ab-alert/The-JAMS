@@ -1,0 +1,42 @@
+{
+  "dataset": "USGS NSMP, 2001 Nisqually earthquake, Seattle Fire Station 28",
+  "station": 7027,
+  "recorder": 727,
+  "sample_rate_hz": 200,
+  "rows": 4001,
+  "record_seconds": [
+    15.0,
+    35.0
+  ],
+  "units": "cm/s^2",
+  "input_file": "data/nisqually_2001_seattle_7027.csv",
+  "input_sha256": "2b2fa9779576fe05cf010207b6033b8c564cdeef6b2cb64c6cc35213e7c7565a",
+  "source_url": "https://escweb.wr.usgs.gov/nsmp-data/data_sets/20010228_1.html",
+  "station_table_url": "https://escweb.wr.usgs.gov/nsmp-data/recent_events/20010228_1_peaks.html",
+  "corrected_archive_url": "https://ca.water.usgs.gov/nsmp/20010228_1/zips/20010228_1_corr.zip",
+  "component_files": {
+    "east": "0727c_a.smc",
+    "north": "0727a_a.smc",
+    "up": "0727b_a.smc"
+  },
+  "replay": {
+    "fps": 24,
+    "frame_count": 432,
+    "start_screen_seconds": 5.75,
+    "start_record_seconds": 17.75,
+    "time_compression": 1.75,
+    "signed_filter_samples": 17,
+    "rms_window_samples": 111,
+    "rms_normalizer_cm_s2": 27.0
+  },
+  "mapping": {
+    "fixture": "pitch=north*0.11 deg, roll=-east*0.13 deg",
+    "alarm": "integral(max(strength-0.25,0),dt) >= 0.36",
+    "emission": "0.20 + 5.0*strength after alarm threshold",
+    "dust": "0.027 * strength^1.4",
+    "camera": "offset=[0.0025*east,0.0018*north,0.0012*up] m; small rotation"
+  },
+  "first_alarm_screen_seconds": 6.625,
+  "mapping_csv": "data/usgs_scene_response.csv",
+  "interpretation": "Artistic transfer of a measured station record. Not a site-specific ground displacement or engineering damage prediction. Existing tower release times remain authored."
+}
