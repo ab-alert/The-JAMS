@@ -1,0 +1,31 @@
+# Omniverse / USD Composer temporary files
+.thumbs/
+*.tmp
+*.bak
+*.usd.lock
+
+# Python cache
+__pycache__/
+
+# Windows and Mac system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Jiayue: original local delivery copies (the extracted project is tracked).
+/Seattle_Cinematic_Source.zip
+/Seattle_Escape_Mixed_16s.mp4
+/Seattle_ThirdPerson_Collapse_12s.mp4
+/SHA256.json
+/USD_Dependency_Validation.json
+/使用说明.txt
+*.py[cod]
+*.log
+_runtime*/
+work/
+**/*_frames/
+**/viewport_frames/
+.venv/
+.env
+.env.*
+!.env.example

@@ -1,0 +1,28 @@
+{
+  "valid": true,
+  "input_rows": 4001,
+  "sample_rate_hz": 200,
+  "usd_response_samples": 432,
+  "input_zero_test": "zero accelerations produce no new sway, no new dust and no alarm",
+  "east_axis_sign_test": "sign reversal flips fixture roll while RMS remains unchanged",
+  "usd_variant_test": {
+    "frame": 185,
+    "enabled_rotation_deg": [
+      0.755925178527832,
+      -6.241926193237305,
+      0.0
+    ],
+    "bypass_rotation_deg": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "enabled_dust_density": 0.027000000700354576,
+    "bypass_dust_density": 0.0,
+    "camera_differs": true
+  },
+  "local_dependencies_checked": 4,
+  "missing_local_assets": [],
+  "scene_sha256": "4903eda437b2f2d3124b794cbc1cb74a49d5fd4bfd4ae8b02202e70dd12b035b",
+  "scope": "New seismic responses only. Original tower-release choreography is retained in both variants."
+}

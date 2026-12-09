@@ -1,0 +1,82 @@
+{
+ "/World/Moonlight.inputs:intensity": 500.0,
+ "/World/Moonlight.inputs:angle": 2.0,
+ "/World/Moonlight.inputs:color": [
+  0.6,
+  0.7,
+  0.95
+ ],
+ "/World/ColdAmbient.inputs:intensity": 120.0,
+ "/World/ColdAmbient.inputs:color": [
+  0.25,
+  0.32,
+  0.45
+ ],
+ "/World/BacklightThroughFog.inputs:intensity": 250000.0,
+ "/World/BacklightThroughFog.inputs:color": [
+  0.62,
+  0.74,
+  0.95
+ ],
+ "/World/ColdKey.inputs:intensity": 800000.0,
+ "/World/ColdKey.inputs:color": [
+  0.55,
+  0.68,
+  0.92
+ ],
+ "/World/Rim.inputs:intensity": 300000.0,
+ "/World/Rim.inputs:color": [
+  0.5,
+  0.62,
+  0.85
+ ],
+ "/World/Looks/M_Facade/emis.inputs:scale": [
+  3.5,
+  3.5,
+  3.5,
+  1
+ ],
+ "/World/Looks/M_LampHead/pbr.inputs:emissiveColor": [
+  9,
+  6.5,
+  3.2
+ ],
+ "/World/Looks/M_EmberWarm/pbr.inputs:emissiveColor": [
+  4.0,
+  2.2,
+  0.7
+ ],
+ "/World/Looks/M_CarRed/pbr.inputs:diffuseColor": [
+  0.32,
+  0.04,
+  0.04
+ ],
+ "/World/Looks/M_CarBlue/pbr.inputs:diffuseColor": [
+  0.05,
+  0.1,
+  0.22
+ ],
+ "/World/Looks/M_PaintYellow/pbr.inputs:diffuseColor": [
+  0.6,
+  0.45,
+  0.1
+ ],
+ "/World/Looks/M_Leaf/pbr.inputs:diffuseColor": [
+  0.025,
+  0.05,
+  0.03
+ ],
+ "/World/Looks/M_Bark/pbr.inputs:diffuseColor": [
+  0.09,
+  0.07,
+  0.05
+ ],
+ "/World/Looks/M_Facade/albedo.inputs:file": "@./textures/facade_albedo.png",
+ "/World/Looks/M_FacadeDead/albedo.inputs:file": "@./textures/facade_albedo.png",
+ "/World/Looks/M_Stone/albedo.inputs:file": "@./textures/concrete_albedo.png",
+ "/World/Looks/M_StoneDark/albedo.inputs:file": "@./textures/concrete_albedo.png",
+ "/World/Looks/M_Ceiling/albedo.inputs:file": "@./textures/concrete_albedo.png",
+ "/World/Looks/M_Asphalt/albedo.inputs:file": "@./textures/asphalt_albedo.png",
+ "/World/Looks/M_AsphaltBroken/albedo.inputs:file": "@./textures/asphalt_albedo.png",
+ "/World/Looks/M_Sidewalk/albedo.inputs:file": "@./textures/sidewalk_albedo.png"
+}

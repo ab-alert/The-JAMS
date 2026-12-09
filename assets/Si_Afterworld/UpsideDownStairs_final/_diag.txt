@@ -1,0 +1,11 @@
+fog [0.08, 0.081, 0.083] end 1800.0
+sat [0.3, 0.3, 0.3] histogram False
+/World/Atmosphere/SkyBelow | (0.9, 0.9, 0.9) | 120.0 | inherited
+/World/Atmosphere/RedBeacon/Glow | (1, 0.08, 0.05) | 1.0 | inherited
+/World/Moonlight | (0.9, 0.9, 0.9) | 160.0 | inherited
+/World/ColdAmbient | (0.75, 0.75, 0.75) | 60.0 | inherited
+/World/BacklightThroughFog | (0.9, 0.9, 0.9) | 25000.0 | inherited
+/World/ColdKey | (0.85, 0.85, 0.85) | 50000.0 | inherited
+/World/Rim | (0.85, 0.85, 0.85) | 25000.0 | inherited
+/CinematicWorld/Lighting/SunsetSun | (1, 0.42, 0.16) | 3500.0 | inherited
+/CinematicWorld/Lighting/PortalLight | (1, 0.18, 0.025) | 45000.0 | inherited
