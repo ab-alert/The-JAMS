@@ -1,0 +1,533 @@
+{
+  "camera": {
+    "camera_path": "/SeattleRuins/Escape/Cameras/FirstPersonRun",
+    "fps": 24.0,
+    "seconds": 16.0,
+    "frame_start": 0,
+    "frame_end": 384,
+    "frame_count": 384,
+    "sample_count": 385,
+    "capture_frame_end": 383,
+    "resets_parent_transform_stack": true,
+    "route_start": [
+      120.0,
+      500.0,
+      24.82
+    ],
+    "route_end": [
+      120.0,
+      423.0,
+      24.82
+    ],
+    "route_distance_m": 77.0,
+    "ground_z": 23.0,
+    "nominal_eye_height_m": 1.82,
+    "eye_z_range": [
+      24.756871697847266,
+      24.867603867160767
+    ],
+    "speed_m_per_s": {
+      "cruise": 5.0,
+      "end": 2.0
+    },
+    "minimum_west_lip_clearance_m": 20.029003668522122,
+    "route_ground_waypoints": [
+      [
+        120.0,
+        500.0,
+        23.0
+      ],
+      [
+        120.0,
+        465.0,
+        23.0
+      ],
+      [
+        120.0,
+        430.0,
+        23.0
+      ],
+      [
+        120.0,
+        423.0,
+        23.0
+      ]
+    ],
+    "quake_times_seconds": [
+      1.8,
+      6.2,
+      10.4,
+      13.6
+    ],
+    "west_dodge_intervals_seconds": [
+      [
+        5.5,
+        7.2
+      ],
+      [
+        10.0,
+        11.5
+      ]
+    ],
+    "west_dodge_max_m": 1.2,
+    "abyss_side": "left/east/+X; safe retreat is right/west/-X",
+    "route_contract": "route_at(t,seconds=16) -> (unshaken_eye_xyz, travel_forward_xyz)",
+    "final_look": "decelerate and turn left toward southeast, looking down 24 degrees",
+    "requires_dedicated_surface": "Z23m street along X120,Y500..423; effects module authors it"
+  },
+  "destruction": {
+    "root": "/SeattleRuins/Escape/ForegroundEffects",
+    "animation_kind": "authored deterministic foreground animation; not a new physics simulation",
+    "fps": 24,
+    "seconds": 16,
+    "authored_samples_per_channel": 385,
+    "road_surface_z": 23.0,
+    "eye_surface_clearance": 1.82,
+    "local_cut_rectangle": [
+      108.0,
+      412.0,
+      141.0,
+      514.0
+    ],
+    "new_rift_floor_z": -55.0,
+    "new_rift_depth_m": 78.0,
+    "safe_west_plates": 18,
+    "moving_road_panels": 38,
+    "flying_debris_count": 56,
+    "trembling_facade_paths": [
+      "/SeattleRuins/Escape/ForegroundEffects/TremblingFacades/Masonry_1",
+      "/SeattleRuins/Escape/ForegroundEffects/TremblingFacades/Masonry_2",
+      "/SeattleRuins/Escape/ForegroundEffects/TremblingFacades/Masonry_3"
+    ],
+    "dust_plumes": [
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_1",
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_2",
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_3",
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_4",
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_5",
+      "/SeattleRuins/Escape/ForegroundEffects/Dust/Plume_6"
+    ],
+    "shock_seconds": [
+      1.8,
+      6.2,
+      10.4,
+      13.6
+    ],
+    "branch_crossings": [
+      {
+        "y": 468.25,
+        "arrival_seconds": 6.35,
+        "west_edge_x": 119.5
+      },
+      {
+        "y": 446.25,
+        "arrival_seconds": 10.75,
+        "west_edge_x": 119.5
+      }
+    ],
+    "ground_cut_report": {
+      "overridden_ground_meshes": [
+        "/SeattleRuins/SeattleContext/Ground",
+        "/SeattleRuins/Expansion/Infrastructure/Ground/UrbanGround_ConcreteSoot",
+        "/SeattleRuins/Expansion/Infrastructure/RoadNetwork/NorthSouth_Asphalt",
+        "/SeattleRuins/Expansion/Infrastructure/RoadNetwork/NorthSouthPatches_AsphaltPatch",
+        "/SeattleRuins/Expansion/Infrastructure/RoadNetwork/DeepRoadCracks_CrackInterior",
+        "/SeattleRuins/Expansion/Infrastructure/DistrictFoundations/FracturedCurbs_ConcreteExposed",
+        "/SeattleRuins/Expansion/Infrastructure/LooseRubble/AngularDebris_ConcreteExposed",
+        "/SeattleRuins/Expansion/Infrastructure/LooseRubble/AngularDebris_ConcreteAsh",
+        "/SeattleRuins/Expansion/Infrastructure/LooseRubble/AngularDebris_ConcreteSoot",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/FracturedRoadShoulders/AngularConcreteShards_ConcreteAsh",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/FracturedRoadShoulders/AngularConcreteShards_ConcreteSoot",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/FracturedRoadShoulders/AngularConcreteShards_ConcreteExposed",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/FracturedRoadShoulders/AngularConcreteShards_Masonry",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/FracturedRoadShoulders/AngularConcreteShards_ConcreteDust",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/ReinforcedBrokenRoadSlabs/LayeredSlabs_ConcreteAsh",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/ReinforcedBrokenRoadSlabs/LayeredSlabs_ConcreteExposed",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/ReinforcedBrokenRoadSlabs/LayeredSlabs_ConcreteDust",
+        "/SeattleRuins/Expansion/Infrastructure/RoadDereliction/ReinforcedBrokenRoadSlabs/ExposedRebar_RustDark",
+        "/SeattleRuins/Cataclysm/Terrain/WestRimSupport/TopSurface_ConcreteSoot",
+        "/SeattleRuins/Cataclysm/Terrain/WestFrayedLip_ConcreteExposed",
+        "/SeattleRuins/Cataclysm/Terrain/WestDanglingRebar_RustDark"
+      ],
+      "source_faces": 155173,
+      "remaining_or_split_faces": 154514,
+      "observed_ground_z_ranges": [
+        [
+          17.299999237060547,
+          21.299999237060547
+        ],
+        [
+          21.100000023841858,
+          21.780000001192093
+        ],
+        [
+          21.875,
+          22.014999999664724
+        ],
+        [
+          21.95894965901971,
+          22.085050337016582
+        ],
+        [
+          22.01300000026822,
+          22.026000000536442
+        ],
+        [
+          21.980000000447035,
+          22.30000001192093
+        ],
+        [
+          21.75128135085106,
+          24.001308917999268
+        ],
+        [
+          21.75012817978859,
+          23.998393893241882
+        ],
+        [
+          21.751031011343002,
+          23.97268235683441
+        ],
+        [
+          21.985000000335276,
+          25.23512601852417
+        ],
+        [
+          21.985000000335276,
+          25.09431004524231
+        ],
+        [
+          21.985000000335276,
+          25.13052201271057
+        ],
+        [
+          21.985000000335276,
+          24.95229697227478
+        ],
+        [
+          21.985000000335276,
+          24.879608869552612
+        ],
+        [
+          21.338942885398865,
+          23.51808989048004
+        ],
+        [
+          21.44485181570053,
+          23.65298092365265
+        ],
+        [
+          21.613577246665955,
+          23.74222695827484
+        ],
+        [
+          21.666449427604675,
+          24.321064949035645
+        ],
+        [
+          21.75252342224121,
+          22.69822120666504
+        ],
+        [
+          19.029037475585938,
+          24.757671356201172
+        ],
+        [
+          14.99949836730957,
+          21.81242561340332
+        ]
+      ]
+    },
+    "moving_panel_triggers": [
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_00_0",
+        "trigger_seconds": 13.07094101260168,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_00_1",
+        "trigger_seconds": 12.981083044909388,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_01_0",
+        "trigger_seconds": 13.03843468804205,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_01_1",
+        "trigger_seconds": 13.165322951563132,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_02_0",
+        "trigger_seconds": 12.054119143404362,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_02_1",
+        "trigger_seconds": 11.99019810751123,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_03_0",
+        "trigger_seconds": 10.629892542862228,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_03_1",
+        "trigger_seconds": 10.679443652342133,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_04_0",
+        "trigger_seconds": 9.499499121674168,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_04_1",
+        "trigger_seconds": 9.505606698634873,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_05_0",
+        "trigger_seconds": 8.423899345609566,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_05_1",
+        "trigger_seconds": 8.465327185967142,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_06_0",
+        "trigger_seconds": 7.192632830825129,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_06_1",
+        "trigger_seconds": 7.3082240759168675,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_07_0",
+        "trigger_seconds": 6.115228184730548,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_07_1",
+        "trigger_seconds": 6.039982543557995,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_08_0",
+        "trigger_seconds": 5.005965992929763,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_08_1",
+        "trigger_seconds": 4.91057129388004,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_09_0",
+        "trigger_seconds": 3.7881805556037005,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_09_1",
+        "trigger_seconds": 3.7528679202563,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_10_0",
+        "trigger_seconds": 2.6485393119414584,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_10_1",
+        "trigger_seconds": 2.620904661662369,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_11_0",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_11_1",
+        "trigger_seconds": 1.8,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_12_0",
+        "trigger_seconds": 1.8,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_12_1",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_13_0",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_13_1",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_14_0",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_14_1",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_15_0",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_15_1",
+        "trigger_seconds": 1.8,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_16_0",
+        "trigger_seconds": 1.8,
+        "hanging": true
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_16_1",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_17_0",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_17_1",
+        "trigger_seconds": 1.8,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/TransverseBranchPlug_0",
+        "trigger_seconds": 5.199999999999999,
+        "hanging": false
+      },
+      {
+        "path": "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/TransverseBranchPlug_1",
+        "trigger_seconds": 9.6,
+        "hanging": false
+      }
+    ],
+    "preserved": "No Cataclysm/Physics body poses, original physics-baked attributes, renderer settings or camera were edited."
+  },
+  "city_tremor": {
+    "root": "/SeattleRuins",
+    "peak_seconds": [
+      1.8,
+      6.2,
+      10.4,
+      13.6
+    ],
+    "max_translation_m": [
+      0.11,
+      0.08,
+      0.045
+    ]
+  },
+  "fps": 24,
+  "seconds": 16,
+  "source_collapse_offset_frames": 48,
+  "source_collapse": "Existing baked PhysX",
+  "foreground_effects": "Deterministic editable USD animation",
+  "foreground_look": {
+    "root": "/SeattleRuins/Escape/ForegroundEffects",
+    "road_plate_count": 56,
+    "treated_plate_paths": [
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_00",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_00_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_00_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_01",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_01_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_01_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_02",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_02_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_02_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_03",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_03_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_03_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_04",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_04_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_04_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_05",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_05_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_05_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_06",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_06_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_06_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_07",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_07_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_07_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_08",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_08_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_08_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_09",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_09_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_09_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_10",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_10_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_10_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_11",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_11_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_11_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_12",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_12_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_12_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_13",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_13_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_13_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_14",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_14_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_14_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_15",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_15_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_15_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_16",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_16_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_16_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/SafeWest_17",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_17_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/BreakingEast_17_1",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/TransverseBranchPlug_0",
+      "/SeattleRuins/Escape/ForegroundEffects/RoadPlates/TransverseBranchPlug_1"
+    ],
+    "asphalt_material": "/SeattleRuins/Escape/ForegroundEffects/Looks/BrokenAsphalt",
+    "concrete_material": "/SeattleRuins/Escape/ForegroundEffects/Looks/FreshFracture",
+    "texture": "Assets/weathered_concrete.png",
+    "texture_color_space": "sRGB",
+    "wrap": "repeat",
+    "roughness": 0.96,
+    "material_subset_family": "materialBind/nonOverlapping",
+    "centimeter_gravel_count": 879,
+    "gravel_max_height_m": 0.038,
+    "thin_ash_patches": 74,
+    "low_rebar_pieces": 20,
+    "detail_mesh_count": 234,
+    "running_band_avoided_x": [
+      118.45,
+      120.35
+    ],
+    "notes": "All surface details use plate-local coordinates and inherit the existing motion. No plate/camera/physics transforms or animation channels were changed."
+  }
+}

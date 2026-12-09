@@ -1,0 +1,27 @@
+[
+  {
+    "file": "Seattle_Cinematic_Source.zip",
+    "bytes": 70603123,
+    "sha256": "235bb63860581e01b3f08062756ddef8b37dce95c9dee7c35ad5b8c1a32ab885"
+  },
+  {
+    "file": "使用说明.txt",
+    "bytes": 2501,
+    "sha256": "971e932e9aa9e5abd7cde95f12b3290954e8d70159ed1e7300803f94602ae007"
+  },
+  {
+    "file": "USD_Dependency_Validation.json",
+    "bytes": 1800,
+    "sha256": "dfba6bd819d5754d69e7e20309b9117b06e9f844f7ae8a7f94efd6c190ee5860"
+  },
+  {
+    "file": "Seattle_Escape_Mixed_16s.mp4",
+    "bytes": 23354853,
+    "sha256": "e57a9a1b2a2cb0d183818d01367717d04d0aa518eb35cda62c8435269342b554"
+  },
+  {
+    "file": "Seattle_ThirdPerson_Collapse_12s.mp4",
+    "bytes": 17802485,
+    "sha256": "68eecda40c02f185b7ed4cea151e30252298414af100d859052cb653acad848d"
+  }
+]

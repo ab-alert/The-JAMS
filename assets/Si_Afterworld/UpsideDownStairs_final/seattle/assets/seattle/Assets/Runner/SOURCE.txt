@@ -1,0 +1,4 @@
+Source: NVIDIA Isaac Sim 6.0, omni.replicator.core 1.13.25 sample tests/data/objects/Worker/Props/Worker.usd and its local skeleton/mesh layers.
+This project-local flattened copy retains the original detailed skinned human geometry. Original unresolved material textures were removed, replaced by project-local procedural material shading and weathered_fabric.png copied from the existing project weathered_concrete.png asset.
+Animation: newly authored deterministic 2-bone IK running gait, not motion capture or physics.
+See NVIDIA-SAMPLE-LICENSE.md for the installed package terms.

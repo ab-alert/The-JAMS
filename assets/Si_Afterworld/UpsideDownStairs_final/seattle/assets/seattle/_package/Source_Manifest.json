@@ -1,0 +1,410 @@
+[
+  {
+    "file": "Assets/generation_prompts.json",
+    "bytes": 3932,
+    "sha256": "62165d13dbbefb7bba2b26cf7f00a73d389dee25961655156991b44ce481de48",
+    "original_source_sha256": "62165d13dbbefb7bba2b26cf7f00a73d389dee25961655156991b44ce481de48"
+  },
+  {
+    "file": "Assets/Runner/NVIDIA-SAMPLE-LICENSE.md",
+    "bytes": 418,
+    "sha256": "413b0035da9b36b6a6bd28bd9c4e9c999a94b9dde31d149631ebd45f0c25513b",
+    "original_source_sha256": "413b0035da9b36b6a6bd28bd9c4e9c999a94b9dde31d149631ebd45f0c25513b"
+  },
+  {
+    "file": "Assets/Runner/Runner_Character.usdc",
+    "bytes": 2834794,
+    "sha256": "b09ebfaf4eeb3cde5595824ed066bb1da0275bc8cf1fe2bc5235b3f5ec6db7a0",
+    "original_source_sha256": "b09ebfaf4eeb3cde5595824ed066bb1da0275bc8cf1fe2bc5235b3f5ec6db7a0"
+  },
+  {
+    "file": "Assets/Runner/SOURCE.txt",
+    "bytes": 588,
+    "sha256": "11d7cb4a8cd618ab2a225160ec1066aa11b92960e875cc90f633bc48855b98ba",
+    "original_source_sha256": "11d7cb4a8cd618ab2a225160ec1066aa11b92960e875cc90f633bc48855b98ba"
+  },
+  {
+    "file": "Assets/Runner/weathered_fabric.png",
+    "bytes": 3727017,
+    "sha256": "01f6867c3d940744fe3713c146d1083eb17c2d6eabe1cae37eabdd178c59dbe2",
+    "original_source_sha256": "01f6867c3d940744fe3713c146d1083eb17c2d6eabe1cae37eabdd178c59dbe2"
+  },
+  {
+    "file": "Assets/rusted_metal.png",
+    "bytes": 3253223,
+    "sha256": "c07a2aed79aa3eae6171eba1c160ae647799bc40db04dd3e292906383b59e652",
+    "original_source_sha256": "c07a2aed79aa3eae6171eba1c160ae647799bc40db04dd3e292906383b59e652"
+  },
+  {
+    "file": "Assets/smoke.nvdb",
+    "bytes": 7021992,
+    "sha256": "d63d362404fb71840e4fa5cc509656cc22edf2e7bde6463a5e3ea5619cd7943d",
+    "original_source_sha256": "d63d362404fb71840e4fa5cc509656cc22edf2e7bde6463a5e3ea5619cd7943d"
+  },
+  {
+    "file": "Assets/smoke.vdb",
+    "bytes": 2594500,
+    "sha256": "735c22eecf8b498aa0c0c7a4098ea4f2c4ad1f63bf601c278094020301093ac9",
+    "original_source_sha256": "735c22eecf8b498aa0c0c7a4098ea4f2c4ad1f63bf601c278094020301093ac9"
+  },
+  {
+    "file": "Assets/volume_info.json",
+    "bytes": 515,
+    "sha256": "31d63fe24ffb7addfa5cb3f9b4380114f53bbe8b9ae0a78b2773ec7096cd1f36",
+    "original_source_sha256": "31d63fe24ffb7addfa5cb3f9b4380114f53bbe8b9ae0a78b2773ec7096cd1f36"
+  },
+  {
+    "file": "Assets/wasteland_sky.png",
+    "bytes": 1568230,
+    "sha256": "0cabb596b103f9fccdce0be77b4b0423d28e20d8efa0497d413cea14e4eac77b",
+    "original_source_sha256": "0cabb596b103f9fccdce0be77b4b0423d28e20d8efa0497d413cea14e4eac77b"
+  },
+  {
+    "file": "Assets/weathered_concrete.png",
+    "bytes": 3727017,
+    "sha256": "01f6867c3d940744fe3713c146d1083eb17c2d6eabe1cae37eabdd178c59dbe2",
+    "original_source_sha256": "01f6867c3d940744fe3713c146d1083eb17c2d6eabe1cae37eabdd178c59dbe2"
+  },
+  {
+    "file": "cataclysm_cameras.py",
+    "bytes": 2762,
+    "sha256": "dd3c260dd8145c1e6f2745bf0fe02cf7680b5f212c71ad3ddd8f519eac73436e",
+    "original_source_sha256": "dd3c260dd8145c1e6f2745bf0fe02cf7680b5f212c71ad3ddd8f519eac73436e"
+  },
+  {
+    "file": "cataclysm_look.py",
+    "bytes": 2399,
+    "sha256": "4621fec1edeab44890f7507f9b14001bac6b24c8671352bd7cee2ee6b6eef18b",
+    "original_source_sha256": "4621fec1edeab44890f7507f9b14001bac6b24c8671352bd7cee2ee6b6eef18b"
+  },
+  {
+    "file": "cataclysm_physics.py",
+    "bytes": 20564,
+    "sha256": "2e43757199f5e0e9fa159e22b08767340228157d19a844ab61d68d9ef1579fab",
+    "original_source_sha256": "2e43757199f5e0e9fa159e22b08767340228157d19a844ab61d68d9ef1579fab"
+  },
+  {
+    "file": "cataclysm_terrain.py",
+    "bytes": 16887,
+    "sha256": "3482133116f2b1fbf40adb8071306e96008350d287976be8d0f51dbadc35ce25",
+    "original_source_sha256": "3482133116f2b1fbf40adb8071306e96008350d287976be8d0f51dbadc35ce25"
+  },
+  {
+    "file": "escape_audio.py",
+    "bytes": 6895,
+    "sha256": "ec9ee5caaf9bb01fbfb6a769e2aee593b28ed0aa2499753e73689a24625c0cc5",
+    "original_source_sha256": "ec9ee5caaf9bb01fbfb6a769e2aee593b28ed0aa2499753e73689a24625c0cc5"
+  },
+  {
+    "file": "escape_camera.py",
+    "bytes": 7488,
+    "sha256": "a74b72908df32cc37e1f9c6cb1b0247e374bc9676d4d13611238f36290ba5f5d",
+    "original_source_sha256": "a74b72908df32cc37e1f9c6cb1b0247e374bc9676d4d13611238f36290ba5f5d"
+  },
+  {
+    "file": "escape_destruction.py",
+    "bytes": 20131,
+    "sha256": "a8b07d7da9b62d47d770cad3c7d6861c8c12ecb26f02800353a9133784d71912",
+    "original_source_sha256": "a8b07d7da9b62d47d770cad3c7d6861c8c12ecb26f02800353a9133784d71912"
+  },
+  {
+    "file": "escape_look.py",
+    "bytes": 10223,
+    "sha256": "e617575f886f3bae3bfafddfe4ae29891127887ff5b2dfc201576b3ae8941fc7",
+    "original_source_sha256": "e617575f886f3bae3bfafddfe4ae29891127887ff5b2dfc201576b3ae8941fc7"
+  },
+  {
+    "file": "escape_mixed_scene.py",
+    "bytes": 10024,
+    "sha256": "6a4e9e9cd1b0416349b43d5536e4d73490e3acf04fabc7d4b4b3702adc063cf3",
+    "original_source_sha256": "6a4e9e9cd1b0416349b43d5536e4d73490e3acf04fabc7d4b4b3702adc063cf3"
+  },
+  {
+    "file": "escape_runner.py",
+    "bytes": 12997,
+    "sha256": "0200ae172ae9c1bc5559a45abbf89cf1ec1e8b89b55441916a30d5b257155dde",
+    "original_source_sha256": "0200ae172ae9c1bc5559a45abbf89cf1ec1e8b89b55441916a30d5b257155dde"
+  },
+  {
+    "file": "escape_thirdperson_camera.py",
+    "bytes": 9357,
+    "sha256": "4c92d1d0ef00633393b3e511cb65a9174b9ba8742fdf8986944fb26ddb2f64a1",
+    "original_source_sha256": "4c92d1d0ef00633393b3e511cb65a9174b9ba8742fdf8986944fb26ddb2f64a1"
+  },
+  {
+    "file": "escape_thirdperson_edit.py",
+    "bytes": 7744,
+    "sha256": "5282a35aecb1e3bb8a0ebfd7218fd636b8bc0df6fa551a5f02cff53ce308125a",
+    "original_source_sha256": "5282a35aecb1e3bb8a0ebfd7218fd636b8bc0df6fa551a5f02cff53ce308125a"
+  },
+  {
+    "file": "expansion_atmosphere.py",
+    "bytes": 2227,
+    "sha256": "c8781de001db8fe28c9fe95050c6a4db4cc48d0d30a53b2c346592e4a35e3838",
+    "original_source_sha256": "c8781de001db8fe28c9fe95050c6a4db4cc48d0d30a53b2c346592e4a35e3838"
+  },
+  {
+    "file": "expansion_districts.py",
+    "bytes": 10195,
+    "sha256": "116ea097058ed41c8636583bd45be82fa0f8f1b98c51bc4ebe1566a57bbcfe92",
+    "original_source_sha256": "116ea097058ed41c8636583bd45be82fa0f8f1b98c51bc4ebe1566a57bbcfe92"
+  },
+  {
+    "file": "expansion_infrastructure.py",
+    "bytes": 10511,
+    "sha256": "7d44fc901ca77351e521e1f6cd8afbabad7ca91548b569a19c91da4e126716a3",
+    "original_source_sha256": "7d44fc901ca77351e521e1f6cd8afbabad7ca91548b569a19c91da4e126716a3"
+  },
+  {
+    "file": "expansion_layout.py",
+    "bytes": 425,
+    "sha256": "c3237d79f5eaf718e771222521710c997bceb9d53fd882a9d2247d3f544d027c",
+    "original_source_sha256": "c3237d79f5eaf718e771222521710c997bceb9d53fd882a9d2247d3f544d027c"
+  },
+  {
+    "file": "expansion_road_debris.py",
+    "bytes": 7216,
+    "sha256": "265c5bb164b21864cb946760393058979977395b8e8efa4211bb57a65fbeca12",
+    "original_source_sha256": "265c5bb164b21864cb946760393058979977395b8e8efa4211bb57a65fbeca12"
+  },
+  {
+    "file": "expansion_ruinfields.py",
+    "bytes": 8916,
+    "sha256": "18c41af07e546787a7de7093154b2bc99a2ce36e6d1b075901bfece4a548d1f2",
+    "original_source_sha256": "18c41af07e546787a7de7093154b2bc99a2ce36e6d1b075901bfece4a548d1f2"
+  },
+  {
+    "file": "launch_cataclysm_seattle.py",
+    "bytes": 1804,
+    "sha256": "7f531b2d1286cdbb198dbd7ac43bb09564a3deb44d8ec9b8e0f935d8b60eef64",
+    "original_source_sha256": "7f531b2d1286cdbb198dbd7ac43bb09564a3deb44d8ec9b8e0f935d8b60eef64"
+  },
+  {
+    "file": "launch_escape_seattle.py",
+    "bytes": 1973,
+    "sha256": "079f355847f4a0997c353aeb40cc63d1bad9faf3762640fbefc4743a28767399",
+    "original_source_sha256": "079f355847f4a0997c353aeb40cc63d1bad9faf3762640fbefc4743a28767399"
+  },
+  {
+    "file": "launch_expanded_seattle.py",
+    "bytes": 1785,
+    "sha256": "b2a5bdba6fde4d4d7e3e460920bf103beb2f678953228e470221cde2b55afe62",
+    "original_source_sha256": "b2a5bdba6fde4d4d7e3e460920bf103beb2f678953228e470221cde2b55afe62"
+  },
+  {
+    "file": "launch_ruined_seattle.py",
+    "bytes": 2897,
+    "sha256": "93b1314f06b330611f486e372060021817f4038c05c45387cd29194136bfcbbd",
+    "original_source_sha256": "93b1314f06b330611f486e372060021817f4038c05c45387cd29194136bfcbbd"
+  },
+  {
+    "file": "launch_seattle_cinematic.py",
+    "bytes": 2111,
+    "sha256": "12237f3bd86bc972a7fe5424a99f93ab337801235b48b81e6ede25f7da7df6c0",
+    "original_source_sha256": "12237f3bd86bc972a7fe5424a99f93ab337801235b48b81e6ede25f7da7df6c0"
+  },
+  {
+    "file": "launch_thirdperson_seattle.py",
+    "bytes": 1994,
+    "sha256": "f0f058a5818dc9224a7046b6b76c7c86e6b67f15dc6992fb63df320b35858d2d",
+    "original_source_sha256": "f0f058a5818dc9224a7046b6b76c7c86e6b67f15dc6992fb63df320b35858d2d"
+  },
+  {
+    "file": "mux_escape_audio.py",
+    "bytes": 1692,
+    "sha256": "e6d10cb087960b4b0683a7f038aeec1a2703a40aa164c111545d0cd4e5623fc6",
+    "original_source_sha256": "e6d10cb087960b4b0683a7f038aeec1a2703a40aa164c111545d0cd4e5623fc6"
+  },
+  {
+    "file": "Open_Cataclysm_Seattle.cmd",
+    "bytes": 118,
+    "sha256": "aab50a3dd9dca5357110c8370f51093773c181c61e77c10d92e65f3caac3fac8",
+    "original_source_sha256": "aab50a3dd9dca5357110c8370f51093773c181c61e77c10d92e65f3caac3fac8"
+  },
+  {
+    "file": "Open_Cataclysm_Seattle.py",
+    "bytes": 12760,
+    "sha256": "0ea8d7f2adb1279fbf6fb7169b0804a84d23a41bc7bb4a205f89512960f20992",
+    "original_source_sha256": "0ea8d7f2adb1279fbf6fb7169b0804a84d23a41bc7bb4a205f89512960f20992"
+  },
+  {
+    "file": "Open_Escape_Seattle.py",
+    "bytes": 10262,
+    "sha256": "1d985b2ff25c17855731ba0dd33361531a307445ad299b6aee92e7dcdcaa0b0f",
+    "original_source_sha256": "1d985b2ff25c17855731ba0dd33361531a307445ad299b6aee92e7dcdcaa0b0f"
+  },
+  {
+    "file": "Open_Expanded_Seattle.py",
+    "bytes": 8299,
+    "sha256": "9efceb1b9d9d5ff9479458764658229992081668258f740160643ad7953c0b19",
+    "original_source_sha256": "9efceb1b9d9d5ff9479458764658229992081668258f740160643ad7953c0b19"
+  },
+  {
+    "file": "Open_FirstPerson_Seattle.cmd",
+    "bytes": 115,
+    "sha256": "ab7f5eb6407c4615f259259e261665bb04f65a21c2f7d2ab69c906f7187f807f",
+    "original_source_sha256": "ab7f5eb6407c4615f259259e261665bb04f65a21c2f7d2ab69c906f7187f807f"
+  },
+  {
+    "file": "Open_Seattle_Cinematic.cmd",
+    "bytes": 118,
+    "sha256": "d6ed283c5cdd561421ce531b834b53377173af27a6853eae5a34f6b127ed0a60",
+    "original_source_sha256": "d6ed283c5cdd561421ce531b834b53377173af27a6853eae5a34f6b127ed0a60"
+  },
+  {
+    "file": "Open_Seattle_Cinematic.py",
+    "bytes": 5063,
+    "sha256": "473f8a647149190adcd16a42e670e107515efd7475d99317900aa15e6e62016f",
+    "original_source_sha256": "473f8a647149190adcd16a42e670e107515efd7475d99317900aa15e6e62016f"
+  },
+  {
+    "file": "Open_Standalone_Seattle.py",
+    "bytes": 8430,
+    "sha256": "240baea1fd700b4b392a1a61c16913113122e09da5e1caf91d9ff213891128b5",
+    "original_source_sha256": "240baea1fd700b4b392a1a61c16913113122e09da5e1caf91d9ff213891128b5"
+  },
+  {
+    "file": "Open_ThirdPerson_Seattle.cmd",
+    "bytes": 120,
+    "sha256": "ceb3aaf30a274809beaf7cc1b44a88fbb393aaa8f87126a2338ccaf46ba18bf9",
+    "original_source_sha256": "ceb3aaf30a274809beaf7cc1b44a88fbb393aaa8f87126a2338ccaf46ba18bf9"
+  },
+  {
+    "file": "Open_ThirdPerson_Seattle.py",
+    "bytes": 12051,
+    "sha256": "372c158bcbd075d6456414acce6b6b3f8fa9d1f89a62c75aa20955bbd531f326",
+    "original_source_sha256": "372c158bcbd075d6456414acce6b6b3f8fa9d1f89a62c75aa20955bbd531f326"
+  },
+  {
+    "file": "ruins_atmosphere.py",
+    "bytes": 6256,
+    "sha256": "b5615b0a1d433a459d3ce29ef085b0e0b5f77ccc04265153077fc8b94d2459ab",
+    "original_source_sha256": "b5615b0a1d433a459d3ce29ef085b0e0b5f77ccc04265153077fc8b94d2459ab"
+  },
+  {
+    "file": "ruins_geometry.py",
+    "bytes": 23790,
+    "sha256": "6e926b576a8c5c7b1fed46dbda7fd50ac3d65604f9bc80fefa4583f71b176b6f",
+    "original_source_sha256": "6e926b576a8c5c7b1fed46dbda7fd50ac3d65604f9bc80fefa4583f71b176b6f"
+  },
+  {
+    "file": "Seattle_Cataclysm_Base.usdc",
+    "bytes": 14845368,
+    "sha256": "729290fcddbb182448f95f269330699d948e2573c85976dc16e97b91c13f7cb4",
+    "original_source_sha256": "729290fcddbb182448f95f269330699d948e2573c85976dc16e97b91c13f7cb4"
+  },
+  {
+    "file": "Seattle_Cataclysm_LivePhysics.usdc",
+    "bytes": 15923819,
+    "sha256": "c0a72167e6da829ab5880428861a36f78bfe6a3ccb82f97444b997964b4a3f2f",
+    "original_source_sha256": "c0a72167e6da829ab5880428861a36f78bfe6a3ccb82f97444b997964b4a3f2f"
+  },
+  {
+    "file": "Seattle_Cataclysm_Physics_Report.json",
+    "bytes": 94871,
+    "sha256": "8de60ff3a037f0ff290f4581556dec036d0c711fddff64213b79dea5fe50300a",
+    "original_source_sha256": "8de60ff3a037f0ff290f4581556dec036d0c711fddff64213b79dea5fe50300a"
+  },
+  {
+    "file": "Seattle_Escape_Mixed.usda",
+    "bytes": 230587,
+    "sha256": "c26e2454f985280220addb8cac148f9384db1449e3f82821c8642477f902bbe7",
+    "original_source_sha256": "c26e2454f985280220addb8cac148f9384db1449e3f82821c8642477f902bbe7"
+  },
+  {
+    "file": "Seattle_Escape_Mixed_Sequence_Report.json",
+    "bytes": 2912,
+    "sha256": "c8a49867b6d546eac7f57593df599b75477a117f0b71d86f2b11d6865ab070dc",
+    "original_source_sha256": "c8a49867b6d546eac7f57593df599b75477a117f0b71d86f2b11d6865ab070dc"
+  },
+  {
+    "file": "Seattle_FirstPerson_Earthquake.usda",
+    "bytes": 51881498,
+    "sha256": "6801ff8f044a019c9eafdcbef1ae31ffd0f79ec13d9dcc1e614fca28cda90d51",
+    "original_source_sha256": "6801ff8f044a019c9eafdcbef1ae31ffd0f79ec13d9dcc1e614fca28cda90d51"
+  },
+  {
+    "file": "Seattle_FirstPerson_Earthquake_Foley.json",
+    "bytes": 1181,
+    "sha256": "39dc93d3fcfa1d286e05d43b6555603ae7898b287725bd037849cdd1c8fd93f1",
+    "original_source_sha256": "39dc93d3fcfa1d286e05d43b6555603ae7898b287725bd037849cdd1c8fd93f1"
+  },
+  {
+    "file": "Seattle_FirstPerson_Earthquake_Foley.wav",
+    "bytes": 3072044,
+    "sha256": "e1bc37801f71c4ca44cf0e38e67d6e5c2b4d02b9018dbcb3f1ce0038e233fca3",
+    "original_source_sha256": "e1bc37801f71c4ca44cf0e38e67d6e5c2b4d02b9018dbcb3f1ce0038e233fca3"
+  },
+  {
+    "file": "Seattle_FirstPerson_Preview.png",
+    "bytes": 1554881,
+    "sha256": "601276ab3d1259ed0b5576a1c0e3cc29b9968c8ebd45ef987048092f3c3134c7",
+    "original_source_sha256": "601276ab3d1259ed0b5576a1c0e3cc29b9968c8ebd45ef987048092f3c3134c7"
+  },
+  {
+    "file": "Seattle_FirstPerson_Sequence_Report.json",
+    "bytes": 19629,
+    "sha256": "c564f2a1f0adf52f110a64690af05ccfb86cb43c56de3482573b6d665556103d",
+    "original_source_sha256": "c564f2a1f0adf52f110a64690af05ccfb86cb43c56de3482573b6d665556103d"
+  },
+  {
+    "file": "seattle_landmarks.py",
+    "bytes": 9684,
+    "sha256": "1f8276254ac24fd5fa3f0ca5175bbd695322796be78e0b8eaa65ccc29529fc02",
+    "original_source_sha256": "1f8276254ac24fd5fa3f0ca5175bbd695322796be78e0b8eaa65ccc29529fc02"
+  },
+  {
+    "file": "Seattle_ThirdPerson_Collapse.usda",
+    "bytes": 3267093,
+    "sha256": "5c03d5ac5996895445b09422daaf3db1142e9bfe89c0aecccb3ab1e2b285329a",
+    "original_source_sha256": "0fe4ff6d96d438887a9b69211ce12e0800d089f18d259d55f7a7b0cea75b01a6"
+  },
+  {
+    "file": "Seattle_ThirdPerson_DeepFall.png",
+    "bytes": 1530585,
+    "sha256": "2415dbc40a8172179209522155567ff683b5a182100be3276cc1460f44f3eca7",
+    "original_source_sha256": "2415dbc40a8172179209522155567ff683b5a182100be3276cc1460f44f3eca7"
+  },
+  {
+    "file": "Seattle_ThirdPerson_Preview.png",
+    "bytes": 1479700,
+    "sha256": "255dfd91cd5f0aec8e4fb9a8aa3720139588e90e036c4f3359d29dcc92402fa9",
+    "original_source_sha256": "255dfd91cd5f0aec8e4fb9a8aa3720139588e90e036c4f3359d29dcc92402fa9"
+  },
+  {
+    "file": "Seattle_ThirdPerson_Sequence_Report.json",
+    "bytes": 9760,
+    "sha256": "ed93466f1b14ef1362069facbbe6fceff0aaf6f90e3470b8d6d4195958091400",
+    "original_source_sha256": "ed93466f1b14ef1362069facbbe6fceff0aaf6f90e3470b8d6d4195958091400"
+  },
+  {
+    "file": "Seattle_Wasteland_Base.usdc",
+    "bytes": 9438424,
+    "sha256": "3a6152b7de98a8f82d136eb7adf2a3e6754ccb82781e35f939f63a3a2e68d796",
+    "original_source_sha256": "3a6152b7de98a8f82d136eb7adf2a3e6754ccb82781e35f939f63a3a2e68d796"
+  },
+  {
+    "file": "Seattle_Wasteland_Cataclysm.usda",
+    "bytes": 57483112,
+    "sha256": "ceb2e02fad0e8634989c77e0654d71abec0e8a9cc78b5ce9319ba04025a775fe",
+    "original_source_sha256": "ceb2e02fad0e8634989c77e0654d71abec0e8a9cc78b5ce9319ba04025a775fe"
+  },
+  {
+    "file": "wasteland_architecture.py",
+    "bytes": 12776,
+    "sha256": "09412b17730590b7720eb4c8f07c6a286f82e3c169e2126da6164562f1771146",
+    "original_source_sha256": "09412b17730590b7720eb4c8f07c6a286f82e3c169e2126da6164562f1771146"
+  },
+  {
+    "file": "wasteland_materials.py",
+    "bytes": 4606,
+    "sha256": "d26f4ff14ea0d1084ae89036c9cb46136a27bdfe356355b42644de426e90ee71",
+    "original_source_sha256": "d26f4ff14ea0d1084ae89036c9cb46136a27bdfe356355b42644de426e90ee71"
+  },
+  {
+    "file": "wasteland_props.py",
+    "bytes": 11865,
+    "sha256": "3fa5e02eb4aebbc850923fc4fda442c4a6130042adb72faf9bdea7e2fe051500",
+    "original_source_sha256": "3fa5e02eb4aebbc850923fc4fda442c4a6130042adb72faf9bdea7e2fe051500"
+  }
+]
